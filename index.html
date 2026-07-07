@@ -54,73 +54,17 @@
       <!-- ===== HERO: PREMIUM COFFEE & BAKERY BANNER ===== -->
       <section class="hero" aria-labelledby="hero-heading">
         <div class="hero-banner">
-          <!-- High-quality visual placeholder: flat white pour + fruit scone -->
-          <div class="hero-visual" role="img" aria-label="A barista pouring micro-foam into a flat white beside a warm fruit scone with jam and cream">
-            <svg class="hero-visual-bg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-              <defs>
-                <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" style="stop-color:#2a2119"/>
-                  <stop offset="50%" style="stop-color:#3d3228"/>
-                  <stop offset="100%" style="stop-color:#1e1611"/>
-                </linearGradient>
-                <radialGradient id="warmGlow" cx="70%" cy="40%" r="50%">
-                  <stop offset="0%" style="stop-color:#c47a3a;stop-opacity:0.35"/>
-                  <stop offset="100%" style="stop-color:#1e1611;stop-opacity:0"/>
-                </radialGradient>
-                <linearGradient id="milkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                  <stop offset="0%" style="stop-color:#fbf9f4"/>
-                  <stop offset="100%" style="stop-color:#e8e2d6"/>
-                </linearGradient>
-                <linearGradient id="coffeeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                  <stop offset="0%" style="stop-color:#5c3d2e"/>
-                  <stop offset="100%" style="stop-color:#3d2518"/>
-                </linearGradient>
-              </defs>
-              <rect width="1200" height="700" fill="url(#bgGrad)"/>
-              <rect width="1200" height="700" fill="url(#warmGlow)"/>
-
-              <!-- Wooden counter surface -->
-              <rect x="0" y="480" width="1200" height="220" fill="#2a1f15"/>
-              <rect x="0" y="480" width="1200" height="8" fill="#3d2e22" opacity="0.6"/>
-
-              <!-- Flat white cup -->
-              <ellipse cx="380" cy="520" rx="90" ry="18" fill="#1a1209" opacity="0.4"/>
-              <path d="M300 440 Q300 520 380 530 Q460 520 460 440 Z" fill="#f5f0e8"/>
-              <path d="M310 450 Q310 510 380 518 Q450 510 450 450 Z" fill="url(#coffeeGrad)"/>
-              <!-- Micro-foam latte art -->
-              <ellipse cx="380" cy="470" rx="55" ry="35" fill="#fbf9f4" opacity="0.95"/>
-              <path d="M355 475 Q380 455 405 475 Q380 490 355 475" fill="#e8e2d6"/>
-              <ellipse cx="380" cy="468" rx="20" ry="12" fill="#fbf9f4"/>
-
-              <!-- Milk pour stream -->
-              <path d="M420 180 Q400 300 385 420" stroke="url(#milkGrad)" stroke-width="14" fill="none" stroke-linecap="round" opacity="0.9"/>
-              <path d="M425 160 Q405 280 388 400" stroke="#fbf9f4" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.7"/>
-
-              <!-- Pitcher -->
-              <path d="M480 120 L520 100 L540 200 L500 230 Z" fill="#8a9a8c" opacity="0.8"/>
-              <path d="M490 130 L515 115 L530 195 L505 215 Z" fill="#a8b8aa"/>
-
-              <!-- Fruit scone on plate -->
-              <ellipse cx="720" cy="530" rx="110" ry="22" fill="#1a1209" opacity="0.3"/>
-              <ellipse cx="720" cy="510" rx="100" ry="15" fill="#e8e2d6"/>
-              <ellipse cx="720" cy="495" rx="65" ry="40" fill="#d4a574"/>
-              <ellipse cx="700" cy="488" rx="12" ry="10" fill="#8b4513" opacity="0.7"/>
-              <ellipse cx="735" cy="492" rx="10" ry="8" fill="#cd5c5c" opacity="0.8"/>
-              <ellipse cx="715" cy="505" rx="8" ry="7" fill="#cd5c5c" opacity="0.7"/>
-              <!-- Jam & cream -->
-              <ellipse cx="760" cy="500" rx="28" ry="18" fill="#8b2233" opacity="0.85"/>
-              <ellipse cx="775" cy="495" rx="22" ry="14" fill="#fbf9f4" opacity="0.9"/>
-
-              <!-- Steam wisps -->
-              <path d="M360 400 Q350 360 365 320" stroke="#fbf9f4" stroke-width="3" fill="none" opacity="0.25" stroke-linecap="round"/>
-              <path d="M390 395 Q385 355 395 315" stroke="#fbf9f4" stroke-width="2" fill="none" opacity="0.2" stroke-linecap="round"/>
-              <path d="M700 440 Q690 400 700 360" stroke="#fbf9f4" stroke-width="2" fill="none" opacity="0.15" stroke-linecap="round"/>
-
-              <!-- Ambient bokeh -->
-              <circle cx="150" cy="200" r="60" fill="#c47a3a" opacity="0.08"/>
-              <circle cx="950" cy="150" r="80" fill="#c47a3a" opacity="0.06"/>
-              <circle cx="1050" cy="400" r="50" fill="#fbf9f4" opacity="0.04"/>
-            </svg>
+          <!-- Hero background: premium barista coffee photography -->
+          <div class="hero-visual">
+            <img
+              class="hero-visual-bg"
+              src="images/hero.webp"
+              alt="Two hands sharing artisan coffee — a latte with heart latte art and a rich black coffee in dark ceramic mugs"
+              width="1920"
+              height="1080"
+              fetchpriority="high"
+              decoding="async"
+            >
             <div class="hero-overlay" aria-hidden="true"></div>
           </div>
 
