@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Friary Cafe on Laurence Street, Drogheda — premium barista coffee, freshly baked pastries, and warm local hospitality in the heart of town.">
+  <title>The Friary Cafe | Your Daily Coffee Ritual in Drogheda</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <div class="page-wrapper">
+
+    <!-- ===== FIXED STICKY NAVBAR ===== -->
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a href="index.html" class="logo" aria-label="The Friary Cafe — Home">
+          <span class="logo-main">The Friary Cafe</span>
+          <span class="logo-sub">Laurence Street · Drogheda</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Open navigation menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <nav id="main-navigation" class="main-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link is-active" aria-current="page">Home</a></li>
+            <li><a href="menu.html" class="nav-link">Menu</a></li>
+            <li><a href="booking.html" class="nav-link">Table Booking</a></li>
+            <li class="nav-call-mobile">
+              <button type="button" class="btn btn-call btn-block" data-call-modal>Call Cafe</button>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Mobile: icon-only call button -->
+        <button type="button" class="header-call-icon" data-call-modal aria-label="Call The Friary Cafe">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </button>
+
+        <!-- Desktop: full call button -->
+        <button type="button" class="btn btn-call header-cta-desktop" data-call-modal>Call Cafe</button>
+      </div>
+    </header>
+
+    <main id="main-content">
+
+      <!-- ===== HERO: PREMIUM COFFEE & BAKERY BANNER ===== -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-banner">
+          <!-- High-quality visual placeholder: flat white pour + fruit scone -->
+          <div class="hero-visual" role="img" aria-label="A barista pouring micro-foam into a flat white beside a warm fruit scone with jam and cream">
+            <svg class="hero-visual-bg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <defs>
+                <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" style="stop-color:#2a2119"/>
+                  <stop offset="50%" style="stop-color:#3d3228"/>
+                  <stop offset="100%" style="stop-color:#1e1611"/>
+                </linearGradient>
+                <radialGradient id="warmGlow" cx="70%" cy="40%" r="50%">
+                  <stop offset="0%" style="stop-color:#c47a3a;stop-opacity:0.35"/>
+                  <stop offset="100%" style="stop-color:#1e1611;stop-opacity:0"/>
+                </radialGradient>
+                <linearGradient id="milkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" style="stop-color:#fbf9f4"/>
+                  <stop offset="100%" style="stop-color:#e8e2d6"/>
+                </linearGradient>
+                <linearGradient id="coffeeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" style="stop-color:#5c3d2e"/>
+                  <stop offset="100%" style="stop-color:#3d2518"/>
+                </linearGradient>
+              </defs>
+              <rect width="1200" height="700" fill="url(#bgGrad)"/>
+              <rect width="1200" height="700" fill="url(#warmGlow)"/>
+
+              <!-- Wooden counter surface -->
+              <rect x="0" y="480" width="1200" height="220" fill="#2a1f15"/>
+              <rect x="0" y="480" width="1200" height="8" fill="#3d2e22" opacity="0.6"/>
+
+              <!-- Flat white cup -->
+              <ellipse cx="380" cy="520" rx="90" ry="18" fill="#1a1209" opacity="0.4"/>
+              <path d="M300 440 Q300 520 380 530 Q460 520 460 440 Z" fill="#f5f0e8"/>
+              <path d="M310 450 Q310 510 380 518 Q450 510 450 450 Z" fill="url(#coffeeGrad)"/>
+              <!-- Micro-foam latte art -->
+              <ellipse cx="380" cy="470" rx="55" ry="35" fill="#fbf9f4" opacity="0.95"/>
+              <path d="M355 475 Q380 455 405 475 Q380 490 355 475" fill="#e8e2d6"/>
+              <ellipse cx="380" cy="468" rx="20" ry="12" fill="#fbf9f4"/>
+
+              <!-- Milk pour stream -->
+              <path d="M420 180 Q400 300 385 420" stroke="url(#milkGrad)" stroke-width="14" fill="none" stroke-linecap="round" opacity="0.9"/>
+              <path d="M425 160 Q405 280 388 400" stroke="#fbf9f4" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.7"/>
+
+              <!-- Pitcher -->
+              <path d="M480 120 L520 100 L540 200 L500 230 Z" fill="#8a9a8c" opacity="0.8"/>
+              <path d="M490 130 L515 115 L530 195 L505 215 Z" fill="#a8b8aa"/>
+
+              <!-- Fruit scone on plate -->
+              <ellipse cx="720" cy="530" rx="110" ry="22" fill="#1a1209" opacity="0.3"/>
+              <ellipse cx="720" cy="510" rx="100" ry="15" fill="#e8e2d6"/>
+              <ellipse cx="720" cy="495" rx="65" ry="40" fill="#d4a574"/>
+              <ellipse cx="700" cy="488" rx="12" ry="10" fill="#8b4513" opacity="0.7"/>
+              <ellipse cx="735" cy="492" rx="10" ry="8" fill="#cd5c5c" opacity="0.8"/>
+              <ellipse cx="715" cy="505" rx="8" ry="7" fill="#cd5c5c" opacity="0.7"/>
+              <!-- Jam & cream -->
+              <ellipse cx="760" cy="500" rx="28" ry="18" fill="#8b2233" opacity="0.85"/>
+              <ellipse cx="775" cy="495" rx="22" ry="14" fill="#fbf9f4" opacity="0.9"/>
+
+              <!-- Steam wisps -->
+              <path d="M360 400 Q350 360 365 320" stroke="#fbf9f4" stroke-width="3" fill="none" opacity="0.25" stroke-linecap="round"/>
+              <path d="M390 395 Q385 355 395 315" stroke="#fbf9f4" stroke-width="2" fill="none" opacity="0.2" stroke-linecap="round"/>
+              <path d="M700 440 Q690 400 700 360" stroke="#fbf9f4" stroke-width="2" fill="none" opacity="0.15" stroke-linecap="round"/>
+
+              <!-- Ambient bokeh -->
+              <circle cx="150" cy="200" r="60" fill="#c47a3a" opacity="0.08"/>
+              <circle cx="950" cy="150" r="80" fill="#c47a3a" opacity="0.06"/>
+              <circle cx="1050" cy="400" r="50" fill="#fbf9f4" opacity="0.04"/>
+            </svg>
+            <div class="hero-overlay" aria-hidden="true"></div>
+          </div>
+
+          <div class="container hero-content">
+            <span class="hero-badge">Laurence Street · Drogheda</span>
+            <h1 id="hero-heading">Your Daily Coffee Ritual in the Heart of Drogheda</h1>
+            <p class="hero-sub">
+              Slow-roasted barista blends poured with care, freshly baked morning pastries straight from our oven, and the comforting local hospitality that keeps Drogheda coming back — one cup at a time.
+            </p>
+            <div class="hero-actions">
+              <a href="booking.html" class="btn btn-primary btn-lg">Book a Table</a>
+              <a href="menu.html" class="btn btn-secondary btn-lg">Explore the Menu</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== LOCAL VALUE CARDS ===== -->
+      <section class="section" aria-labelledby="values-heading">
+        <div class="container">
+          <header class="section-header">
+            <span class="section-eyebrow">Why Visit Us</span>
+            <h2 id="values-heading">A Cafe Built for the Community</h2>
+            <p>Everything we serve is rooted in quality, warmth, and the rhythm of downtown Drogheda.</p>
+          </header>
+
+          <div class="value-grid">
+            <article class="value-card">
+              <div class="value-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                  <line x1="6" y1="1" x2="6" y2="4"/>
+                  <line x1="10" y1="1" x2="10" y2="4"/>
+                  <line x1="14" y1="1" x2="14" y2="4"/>
+                </svg>
+              </div>
+              <h3>Locally Sourced Bakes</h3>
+              <p>Our morning bakery counter is filled daily with scones, croissants, and savoury rolls made from the finest local ingredients.</p>
+            </article>
+
+            <article class="value-card">
+              <div class="value-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 8h1a4 4 0 1 0 0-8h-1"/>
+                  <path d="M3 8h14v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8z"/>
+                  <path d="M6 2v2"/>
+                  <path d="M10 2v2"/>
+                  <path d="M14 2v2"/>
+                </svg>
+              </div>
+              <h3>Premium Barista Blends</h3>
+              <p>Every cup is crafted with slow-roasted beans and micro-foam precision — from velvet cappuccinos to signature flat whites.</p>
+            </article>
+
+            <article class="value-card">
+              <div class="value-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                  <polyline points="9 22 9 12 15 12 15 22"/>
+                </svg>
+              </div>
+              <h3>Cozy Town Center Atmosphere</h3>
+              <p>Step off Laurence Street into a welcoming space designed for great conversation, quiet reading, and premium coffee.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== WELCOME NARRATIVE ===== -->
+      <section class="section section-alt" aria-labelledby="welcome-heading">
+        <div class="container welcome-layout">
+          <div class="welcome-text">
+            <span class="section-eyebrow">Welcome</span>
+            <h2 id="welcome-heading">Your Corner of Drogheda on Laurence Street</h2>
+            <p>
+              The Friary Cafe has become a cherished community cornerstone on Laurence Street — a place where neighbours catch up over morning coffee, friends linger over lunch, and visitors discover the warmth of independent Drogheda hospitality.
+            </p>
+            <p>
+              Whether you are grabbing a flat white before work, splitting a fruit scone with jam and cream, or settling in for a leisurely afternoon, we are here to make every visit feel like your perfect downtown escape.
+            </p>
+            <p>
+              Pull up a chair, breathe in the aroma of freshly ground beans, and let us take care of the rest.
+            </p>
+          </div>
+
+          <aside class="welcome-accent" aria-label="Customer testimonial">
+            <blockquote>
+              &ldquo;There is nowhere quite like it on Laurence Street — the coffee is exceptional, the scones are heavenly, and the welcome is always genuine.&rdquo;
+            </blockquote>
+            <cite>— A Regular on Laurence Street</cite>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===== SITE FOOTER ===== -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <h2>The Friary Cafe</h2>
+            <p class="footer-tagline">Your Local Corner on Laurence Street.</p>
+          </div>
+
+          <div class="footer-block">
+            <h3>Visit Us</h3>
+            <p>Laurence Street<br>Drogheda, Co. Louth<br>A92 C6K7</p>
+          </div>
+
+          <div class="footer-block">
+            <h3>Contact &amp; Hours</h3>
+            <a href="tel:+353419803295">(041) 980 3295</a>
+            <a href="tel:+353871234567">087-1234567</a>
+            <ul class="footer-hours" aria-label="Opening hours">
+              <li>Mon–Sat: 8:30 AM – 5:00 PM</li>
+              <li>Sunday: Closed</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 The Friary Cafe, Drogheda. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /.page-wrapper -->
+
+  <!-- ===== CALL CAFE MODAL ===== -->
+  <div id="call-modal" class="call-modal-overlay" role="dialog" aria-labelledby="call-modal-title" aria-hidden="true">
+    <div class="call-modal">
+      <div class="call-modal-inner">
+        <button type="button" class="call-modal-close" data-call-close aria-label="Close call options">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+        <h2 id="call-modal-title">Call The Friary Cafe</h2>
+        <p>Reach us directly to book a table or ask about today's specials.</p>
+        <div class="phone-options">
+          <a href="tel:+353419803295" class="phone-link">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <span>
+              <span class="phone-link-label">Landline</span>
+              (041) 980 3295
+            </span>
+          </a>
+          <a href="tel:+353871234567" class="phone-link">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/>
+            </svg>
+            <span>
+              <span class="phone-link-label">Mobile</span>
+              087-1234567
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
